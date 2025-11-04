@@ -1,0 +1,31 @@
+itemId,name,price,isDrinkAvailable,isTakeawayAvailable
+1,Fried Rice,25.00,False,False
+2,Plain Rice,25.00,False,False
+3,Jollof,25.00,False,False
+4,Waffle,25.00,True,False
+5,Pancakes,25.00,True,True
+6,Burger,25.00,True,False
+7,Pizza,25.00,True,True
+8,Pasta,25.00,True,True
+9,Salad,25.00,True,False
+10,Chicken Wrap,13.00,False,False
+11,Grilled Chicken,13.00,False,True
+12,Fish and Chips,14.00,True,False
+13,Tacos,14.00,True,True
+14,Burrito,14.00,False,True
+15,Sandwich,25.00,False,False
+16,Soup,14.00,False,False
+17,Steak,14.00,True,False
+18,Grilled Salmon,14.00,True,False
+19,Pasta Alfredo,25.00,True,True
+20,Spring Rolls,25.00,True,False
+21,Ice Cream,25.00,False,False
+22,Cake,25.00,False,False
+23,Cupcake,25.00,True,True
+24,Fries,25.00,False,False
+25,Onion Rings,25.00,False,True
+26,Smoothie,7.00,True,False
+27,Milkshake,7.00,False,True
+28,Coffee,7.00,False,False
+29,Tea,7.00,True,True
+30,Hot Chocolate,7.00,True,True
